@@ -7,9 +7,9 @@ function Ex2() {
     <div>
       <h2> Color Picker</h2>
       <div style={{ marginBottom: 10 }}>
-        <button onClick={() => setColor("red")}>Đỏ</button>
-        <button onClick={() => setColor("blue")}>Xanh</button>
-        <button onClick={() => setColor("yellow")}>Vàng</button>
+        <button type="button" onClick={() => setColor("red")}>Đỏ</button>
+        <button type="button" onClick={() => setColor("blue")}>Xanh</button>
+        <button type ="button" onClick={() => setColor("yellow")}>Vàng</button>
       </div>
 
       <div
